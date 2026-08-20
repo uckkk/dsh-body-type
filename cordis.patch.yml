@@ -1,0 +1,3 @@
+- insert:
+    - id: body-type
+      name: 'dsh-body-type'
